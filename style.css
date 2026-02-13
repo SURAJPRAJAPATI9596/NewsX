@@ -1,0 +1,228 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  width: 100vw;
+}
+
+/* ===============================COMPLETE CSS FOR ALL PAGE NAVBAR ============================= */
+
+.nav-container {
+  width: 100%;
+  height: 2.5rem;
+  display: flex;
+  justify-content: space-between;
+  background-color: blueviolet;
+  align-items: center;
+  position: fixed;
+  z-index: 10000;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  width: 50%;
+  margin-right: 5%;
+}
+.nav a{
+  color: white;
+  font-size: 1.5rem;
+  text-decoration: none;
+} 
+.name {
+  color: black;
+  font-size: 2rem;
+  margin-left: 5%;
+}
+
+.hide-nav-container {
+  margin-top: 0%;
+  height: 100vh;
+  width: 30%;
+  border-radius: 1rem 0 0 1rem;
+  background-color: blue;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  margin-left: 100%;
+  position: fixed;
+  right:0;
+  transform: translateX(100%);
+  transition: transform 0.4s ease-in-out; 
+  z-index: 700;
+}
+.hide-nav-container nav {
+  margin-left: 10%;
+  margin-top: 10%;
+  width: 100%;
+  height: 50%;
+  background-color: blue;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  row-gap: 10%;
+}
+.hide-nav-btn {
+  position: fixed;
+  margin-left: 92%;
+  color: black;
+  font-size: 1.5rem;
+  cursor: pointer;
+  z-index: 1000;
+  display: none;
+}
+.hide-nav a{
+  text-decoration: none;
+  color: white;
+  font-size: 1.5rem;
+}
+.hide {
+  transform: translateX(0);
+}
+
+ @media (max-width: 1000px) {
+  .nav-container {
+    display: none;
+  }
+  .hide-nav-btn {
+    display: block;
+  }
+}
+/* ================================HERO-SECTION============================  */
+
+.hero{
+  height:50vh;
+  width: 100vw;
+  border:2px solid black;
+  overflow: hidden;
+  position: relative;
+  object-fit: contain;
+  z-index: 500;
+}   
+.hero video{
+   height: 100%;
+  width: 100%; 
+  z-index: 1000;
+  object-fit: cover;
+  transform:scaleX(3,1);
+}
+
+/* =================================SEARCH-SECTION=========================================== */
+
+.search-container{
+  border: 1px solid black;
+  background-color: rgb(231, 112, 112);
+  width: 100%;
+  height: 10%;
+}
+.search-bar{
+  margin-left: 20%;
+  height:90%;
+  width: 50%;
+  display:flex;
+  align-items: center;
+}
+
+.search-box{
+  width: 100%;
+  height: 80%;
+  border-radius: 4rem;
+  font-size: 150%;
+}
+
+.search-box:hover{
+  border: 3px solid black;
+}
+
+
+.search-bar span{
+  font-size: 2.5rem;
+}
+
+.search-bar span:hover{
+    transform: scale(1.1);
+}
+
+/* ===================================RESULT SECTION=========================================== */
+
+.result-container{
+  width: auto;
+  margin-top: 2%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit,320px);
+  justify-content: center;
+  gap: 10px;
+  background-color:rgba(255, 255, 255, 0.2);
+}
+  .result{
+  width:320px;
+  height:250px;
+  border: .000000001px solid black;
+  background-color:white;
+  border-radius: 0.8rem;
+}
+
+.result:hover{
+    transform: scale(1.1);
+}
+
+.result img{
+  width: 320px;
+  height: 180px;
+  border-radius: .8rem ;
+}
+.result p{
+            padding:0rem 1rem 0rem 1rem ;    
+}
+
+/* ===========================================FOOTER SECTION======================================== */
+
+footer{
+  border: 2px solid black;
+  justify-content: center;
+}
+.footer-container{
+  display:flex;
+  border:.5px solid black;
+  justify-content: center;
+  align-items: center;
+  background-color:rgb(38, 31, 65);
+  }
+
+  .card{
+    max-width: 300px;
+    width: 90%;
+    height: 200px;
+    color: BLACK;
+    padding-left: 3rem;
+    color: white;
+  }
+  .border-right{
+    border-right: 2px solid white;
+  }
+
+  .media{
+    align-items: center;
+    border: .5px solid black;
+    height: 25px;
+    width: 100%;
+    background-color: rgb(231, 231, 239);
+  }
+  .media p{
+    display:flex;
+    gap:2rem;
+    justify-content: center;
+    font-size: 1.5rem;
+  }
+
+
+/* ===================================COMMON FOR ALL PAGE EXCEPT HOME(INDEX)=============================== */
+
+
+
+.move{
+   padding: 5%; 
+}
